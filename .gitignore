@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.cache/
+.pytest_cache/
+cache/*
+!cache/.gitkeep
+
+# Sample output IS required as evidence — do not ignore these:
+# output/books.json
+# output/errors.json
+# output/run-report.json
